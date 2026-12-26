@@ -6,13 +6,13 @@
         "start": "node ./dist/index.js"
     },
     "dependencies": {
-        "@hono/node-server": "^2.1.5",
+        "@hono/node-server": "^2.2.0",
         "@jderstd/hono": "~0.8.2",
         "@jderstd/hono-openapi": "~0.2.0",
-        "@scalar/hono-api-reference": "~0.12.12",
+        "@scalar/hono-api-reference": "~0.12.34",
         "@srvkit/vite": "~0.3.0",
         "envow": "~0.1.1",
-        "hono": "^4.13.13",
+        "hono": "^4.13.28",
         "ts-vista": "~0.2.3",
         "zod": "^4.6.7"
     },
@@ -20,12 +20,12 @@
         "@apst/oxfmt": "~0.2.0",
         "@apst/oxlint": "~0.5.0",
         "@apst/tsconfig": "^1.0.0",
-        "@types/node": "^26.6.5",
+        "@types/node": "^26.6.12",
         "oxfmt": "~0.84.0",
         "oxlint": "^1.99.0",
         "tsrs": "^7.1.0",
         "typescript": "^7.1.2",
-        "vite": "^8.3.4",
+        "vite": "^8.4.6",
         "vite-plugin-mkcert": "^2.1.0"
     }
 }
